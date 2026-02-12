@@ -47,12 +47,7 @@ I work across modern JavaScript ecosystems and PHP/Laravel stacks, with strong e
 ## GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mainaaa1&show_icons=true&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mainaaa1&layout=compact&hide_border=true" height="150" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mainaaa1&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Mainaaa1&theme=transparent&hide_border=true" height="165" />
 </p>
 
 ---
