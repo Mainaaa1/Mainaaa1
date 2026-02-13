@@ -47,8 +47,8 @@ I work across modern JavaScript ecosystems and PHP/Laravel stacks, with strong e
 ## GitHub Analytics
 
 <p align="center">
-  <img src="[https://streak-stats.demolab.com?user=Mainaaa1&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=Mainaaa1&theme=transparent&hide_border=true&cache_seconds=3600
-)" height="165" />
+  <img src="https://streak-stats.demolab.com?user=Mainaaa1&theme=transparent&hide_border=true&cache_seconds=3600
+" height="165" />
 </p>
 
 ---
